@@ -1,1 +1,1 @@
-Welcome to the go-kernel-list wiki!
+Welcome to the go-kernellist wiki!
